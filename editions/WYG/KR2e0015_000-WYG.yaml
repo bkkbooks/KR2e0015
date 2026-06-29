@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2e0015/WYG/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書史部五
+  hash: sha256:b14f67abc523da03d0f3895f0bd1a4fc487d6483a8f1f723ef9860afcb5d9dd6
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2e0015_WYG_000-1a, image: WYG0408/WYG0408-0797a.png}
+body:
+  text: 咸淳遺事雜史類提要臣等謹案咸淳遺事二卷不著撰人名氏宋藝文志不著録惟明文淵閣書目載有此書一冊核其詞意疑宋之故臣遺老為之也其書於尊崇錫命諸政典紀載頗詳並備録學士院所行制命之詞而朝廷大政乃多闕畧不載或兵火之餘收僅存之案牘排比成編歟然其遺聞瑣記多史氏之所未備雖識小之流亦足以資考訂而明鑑戒也考度宗咸淳紀號盡於十年而永樂大典載是書自即位改元迄於八年而止尚缺其後二年不知何時散佚其文字亦多脱誤不盡可讀以宋代遺編頗存舊亊外問絶無𫝊本不可竟使之湮沒謹釐其文編為二卷備史籍之一種焉乾隆四十六年三月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀
+  hash: sha256:80584fc79c46f85da969f82962e1bc1e2cecc397b0f14ab56f6d3a103b9aafb9
+metadata:
+  title: 咸淳遺事
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:30:21.785120'
+  juan_title: 提要
+  source:
+    repository: kanripo
+    path: KR2e0015/KR2e0015_000.txt
+hash: sha256:ebf5ea3336cec5e48a2863c46f8cdc361717df27424595437088dfa8887123c3
